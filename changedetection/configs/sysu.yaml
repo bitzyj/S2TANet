@@ -1,0 +1,19 @@
+# Run from the repository root. Explicit CLI options override these defaults.
+common:
+  dataset: SYSU
+  data_root: data/SYSU
+  width: 256
+  height: 256
+  batch_size: 16
+  num_workers: 0
+  backend: auto
+train:
+  pretrained: checkpoints/sam2_hiera_large.pt
+  max_steps: 60000
+  lr: 0.0005
+  lr_mode: poly
+  step_loss: 100
+  seed: 2333
+  savedir: results/SYSU
+test:
+  split: test

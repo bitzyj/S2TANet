@@ -1,0 +1,13 @@
+# Install the appropriate CPU/CUDA PyTorch build first (see README).
+# Runtime versions used in local validation.
+torch==2.5.1
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+einops==0.8.2
+PyYAML==6.0.1
+
+# Build tools for the optional Linux CUDA extensions.
+packaging
+setuptools
+wheel
+ninja
